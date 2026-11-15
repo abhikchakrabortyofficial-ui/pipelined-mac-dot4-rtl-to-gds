@@ -1,0 +1,13 @@
+{
+  "DESIGN_NAME": "mac8",
+  "VERILOG_FILES": "dir::rtl/mac8.v",
+  "CLOCK_PORT": "clk",
+  "CLOCK_PERIOD": 4,
+  "PDK": "sky130A",
+  "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+  "FP_SIZING": "absolute",
+  "DIE_AREA": [0, 0, 99, 99],
+  "CORE_AREA": [5, 5, 94, 94],
+  "PNR_SDC_FILE": "dir::constraints.sdc",
+  "SIGNOFF_SDC_FILE": "dir::constraints.sdc"
+}
