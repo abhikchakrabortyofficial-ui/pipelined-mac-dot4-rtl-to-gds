@@ -1,0 +1,50 @@
+MAXIMUM OPERATING FREQUENCY REPORT
+===========================================================================
+Clock constraint: 4.000 ns (250 MHz)
+Method: Approximation derived from worst setup slack (WNS)
+
+Corner: max_ff_n40C_1v95
+WNS: 0.830091 ns
+Estimated minimum period: 3.169909 ns
+Estimated maximum frequency: 315.467 MHz
+---------------------------------------------------------------------------
+Corner: max_ss_100C_1v60
+WNS: -4.962080 ns
+Estimated minimum period: 8.962080 ns
+Estimated maximum frequency: 111.581 MHz
+---------------------------------------------------------------------------
+Corner: max_tt_025C_1v80
+WNS: -0.818508 ns
+Estimated minimum period: 4.818508 ns
+Estimated maximum frequency: 207.533 MHz
+---------------------------------------------------------------------------
+Corner: min_ff_n40C_1v95
+WNS: 0.886116 ns
+Estimated minimum period: 3.113884 ns
+Estimated maximum frequency: 321.142 MHz
+---------------------------------------------------------------------------
+Corner: min_ss_100C_1v60
+WNS: -4.838699 ns
+Estimated minimum period: 8.838699 ns
+Estimated maximum frequency: 113.139 MHz
+---------------------------------------------------------------------------
+Corner: min_tt_025C_1v80
+WNS: -0.743539 ns
+Estimated minimum period: 4.743539 ns
+Estimated maximum frequency: 210.813 MHz
+---------------------------------------------------------------------------
+Corner: nom_ff_n40C_1v95
+WNS: 0.859205 ns
+Estimated minimum period: 3.140795 ns
+Estimated maximum frequency: 318.391 MHz
+---------------------------------------------------------------------------
+Corner: nom_ss_100C_1v60
+WNS: -4.896204 ns
+Estimated minimum period: 8.896204 ns
+Estimated maximum frequency: 112.407 MHz
+---------------------------------------------------------------------------
+Corner: nom_tt_025C_1v80
+WNS: -0.780308 ns
+Estimated minimum period: 4.780308 ns
+Estimated maximum frequency: 209.192 MHz
+---------------------------------------------------------------------------

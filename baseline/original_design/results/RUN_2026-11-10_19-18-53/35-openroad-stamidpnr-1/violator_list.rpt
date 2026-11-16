@@ -1,0 +1,36 @@
+
+===========================================================================
+Violator List
+============================================================================
+[hold in-reg] reset -> _869_/D : -0.196909
+[hold in-reg] reset -> _868_/D : -0.189610
+[hold in-reg] reset -> _867_/D : -0.189459
+[hold in-reg] enable -> _865_/D : -0.108606
+[hold in-reg] enable -> _864_/D : -0.098849
+[hold in-reg] reset -> _862_/D : -0.026230
+[hold in-reg] reset -> _858_/D : -0.025703
+[hold in-reg] reset -> _859_/D : -0.025455
+[hold in-reg] reset -> _860_/D : -0.019945
+[hold in-reg] reset -> _863_/D : -0.018629
+[hold in-reg] reset -> _861_/D : -0.007061
+[hold in-reg] reset -> _857_/D : -0.004383
+[hold in-reg] reset -> _866_/D : -0.003682
+[hold in-reg] reset -> _855_/D : -0.003670
+[hold in-reg] reset -> _856_/D : -0.001608
+[setup reg-reg] _855_/Q -> _869_/D : -0.923868
+[setup reg-reg] _855_/Q -> _868_/D : -0.904836
+[setup reg-reg] _855_/Q -> _867_/D : -0.831280
+[setup reg-reg] _855_/Q -> _866_/D : -0.635631
+[setup reg-reg] _855_/Q -> _865_/D : -0.616020
+[setup reg-reg] _855_/Q -> _864_/D : -0.477550
+[setup reg-reg] _855_/Q -> _863_/D : -0.316761
+[setup reg-reg] _855_/Q -> _861_/D : -0.192843
+[setup reg-reg] _855_/Q -> _862_/D : -0.149915
+[setup reg-reg] _855_/Q -> _859_/D : -0.100044
+[setup reg-reg] _855_/Q -> _860_/D : -0.021611
+Writing metric timing__hold_vio__count__corner:nom_tt_025C_1v80: 15
+Writing metric timing__hold_r2r__ws__corner:nom_tt_025C_1v80: 1e30
+Writing metric timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 0
+Writing metric timing__setup_vio__count__corner:nom_tt_025C_1v80: 11
+Writing metric timing__setup_r2r__ws__corner:nom_tt_025C_1v80: -0.923868
+Writing metric timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 11

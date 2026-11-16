@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/config/runs/RUN_2026-11-15_18-32-54/tmp/a56e0f1a3bdd4122b40858a2d53a8235.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/config/runs/RUN_2026-11-15_18-32-54/tmp/a56e0f1a3bdd4122b40858a2d53a8235.bb.v"

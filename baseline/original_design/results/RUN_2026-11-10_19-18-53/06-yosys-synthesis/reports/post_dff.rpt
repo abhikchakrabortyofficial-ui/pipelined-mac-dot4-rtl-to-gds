@@ -1,0 +1,40 @@
+107. Printing statistics.
+
+=== mac8 ===
+
+   Number of wires:                502
+   Number of wire bits:            649
+   Number of public wires:           6
+   Number of public wire bits:      39
+   Number of ports:                  6
+   Number of port bits:             39
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                530
+     $_ANDNOT_                     137
+     $_AND_                         50
+     $_MUX_                         40
+     $_NAND_                        34
+     $_NOR_                         12
+     $_NOT_                         15
+     $_ORNOT_                       12
+     $_OR_                          59
+     $_XNOR_                        35
+     $_XOR_                        116
+     sky130_fd_sc_hd__dfxtp_2       20
+
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+
+   Chip area for module '\mac8': 425.408000
+     of which used for sequential elements: 425.408000 (100.00%)
+

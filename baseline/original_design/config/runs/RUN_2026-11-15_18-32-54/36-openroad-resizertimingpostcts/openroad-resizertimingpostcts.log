@@ -1,0 +1,117 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/abhik_chakraborty/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/abhik_chakraborty/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/abhik_chakraborty/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/config/runs/RUN_2026-11-15_18-32-54/34-openroad-cts/mac8.odb'…
+Reading design constraints file at '/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/constraints/constraints.sdc'…
+[INFO] No information on clock propagation in input SDC file-- propagating all clocks.
+[INFO] Setting RC values…
+[INFO RSZ-0094] Found 17 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 17 out of 17 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |            | Endpts | Endpt
+---------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |   -5.287 |      -63.0 |     17 | _869_/D
+       10 |       0 |       6 |        3 |      0 |     2 |   -5.010 |      -61.8 |     17 | _869_/D
+       20 |       0 |       9 |       11 |      0 |     6 |   -4.774 |      -57.8 |     17 | _869_/D
+       30 |       0 |      10 |       26 |      0 |     8 |   -4.528 |      -58.2 |     17 | _869_/D
+       40 |       0 |      12 |       32 |      0 |    13 |   -4.488 |      -58.5 |     17 | _869_/D
+       50 |       0 |      15 |       34 |      0 |    19 |   -4.488 |      -58.6 |     17 | _868_/D
+       52 |       0 |      11 |       31 |      0 |    11 |   -4.454 |      -57.4 |     17 | _855_/D
+       58 |       0 |      13 |       37 |      0 |    11 |   -4.454 |      -57.8 |     17 | _855_/D
+       60 |       0 |      14 |       37 |      0 |    11 |   -4.459 |      -57.8 |     17 | _869_/D
+       61 |       0 |      13 |       37 |      0 |    11 |   -4.454 |      -57.8 |     17 | _855_/D
+       67 |       0 |      15 |       37 |      0 |    14 |   -4.454 |      -57.6 |     17 | _855_/D
+       69 |       0 |      15 |       37 |      0 |    15 |   -4.454 |      -57.5 |     17 | _855_/D
+       70 |       0 |      15 |       37 |      0 |    15 |   -4.454 |      -57.5 |     17 | _855_/D
+       73 |       0 |      15 |       37 |      0 |    16 |   -4.454 |      -57.5 |     17 | _855_/D
+       77 |       0 |      15 |       37 |      0 |    17 |   -4.454 |      -57.5 |     17 | _855_/D
+       80 |       0 |      16 |       37 |      0 |    18 |   -4.475 |      -57.7 |     17 | _869_/D
+       86 |       0 |      15 |       38 |      0 |    17 |   -4.454 |      -57.5 |     17 | _855_/D
+       89 |       0 |      15 |       38 |      0 |    17 |   -4.454 |      -57.5 |     17 | _855_/D
+       90 |       0 |      15 |       38 |      0 |    17 |   -4.454 |      -57.5 |     17 | _855_/D
+       94 |       0 |      15 |       39 |      0 |    17 |   -4.454 |      -57.5 |     17 | _855_/D
+       98 |       0 |      16 |       39 |      0 |    17 |   -4.454 |      -57.1 |     17 | _855_/D
+      100 |       0 |      17 |       39 |      0 |    17 |   -4.460 |      -56.9 |     17 | _869_/D
+      106 |       0 |      18 |       40 |      0 |    17 |   -4.454 |      -57.1 |     17 | _855_/D
+      110 |       0 |      21 |       40 |      0 |    17 |   -4.460 |      -56.9 |     17 | _869_/D
+      113 |       0 |      20 |       40 |      0 |    17 |   -4.454 |      -57.1 |     17 | _855_/D
+      118 |       0 |      20 |       40 |      0 |    17 |   -4.454 |      -57.1 |     17 | _855_/D
+      120 |       0 |      21 |       40 |      0 |    17 |   -4.462 |      -57.2 |     17 | _869_/D
+      130 |       0 |      25 |       46 |      0 |    20 |   -4.524 |      -57.9 |     17 | _869_/D
+      140 |       0 |      32 |       50 |      0 |    21 |   -4.524 |      -57.7 |     17 | _869_/D
+      150 |       0 |      38 |       58 |      0 |    21 |   -4.545 |      -58.2 |     17 | _855_/D
+      160 |       0 |      44 |       66 |      0 |    21 |   -4.744 |      -61.0 |     17 | _869_/D
+      164 |       0 |      32 |       53 |      0 |    17 |   -4.454 |      -57.1 |     17 | _855_/D
+      170 |       0 |      36 |       53 |      0 |    18 |   -4.470 |      -56.9 |     17 | _855_/D
+      180 |       0 |      39 |       56 |      0 |    24 |   -4.454 |      -57.3 |     17 | _855_/D
+      190 |       0 |      46 |       62 |      0 |    24 |   -4.454 |      -57.6 |     17 | _855_/D
+      200 |       0 |      53 |       68 |      0 |    24 |   -4.454 |      -58.0 |     17 | _855_/D
+      210 |       0 |      59 |       76 |      0 |    24 |   -4.454 |      -58.9 |     17 | _855_/D
+      220 |       0 |      66 |       82 |      0 |    24 |   -4.454 |      -59.0 |     17 | _855_/D
+      222 |       0 |      53 |       70 |      0 |    24 |   -4.454 |      -57.0 |     17 | _855_/D
+      230 |       0 |      56 |       74 |      0 |    26 |   -4.454 |      -57.0 |     17 | _855_/D
+      240 |       0 |      62 |       76 |      0 |    29 |   -4.454 |      -56.9 |     17 | _855_/D
+      250 |       0 |      68 |       82 |      0 |    30 |   -4.454 |      -57.3 |     17 | _855_/D
+      260 |       0 |      73 |       89 |      0 |    32 |   -4.454 |      -57.0 |     17 | _855_/D
+      263 |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     264* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     265* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     266* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     267* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     268* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     269* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     270* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     270* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     271* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     272* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     273* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     274* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     275* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     276* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     277* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     278* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     279* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     280* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+     280* |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+    final |       0 |      66 |       81 |      0 |    29 |   -4.454 |      -56.8 |     17 | _855_/D
+---------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 23 buffers.
+[INFO RSZ-0041] Resized 66 instances.
+[INFO RSZ-0043] Swapped pins on 29 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0033] No hold violations found.
+Placement Analysis
+---------------------------------
+total displacement        284.6 u
+average displacement        0.4 u
+max displacement           11.5 u
+original HPWL            7128.2 u
+legalized HPWL           7711.3 u
+delta HPWL                    8 %
+
+[INFO DPL-0020] Mirrored 175 instances
+[INFO DPL-0021] HPWL before            7711.3 u
+[INFO DPL-0022] HPWL after             7430.6 u
+[INFO DPL-0023] HPWL delta               -3.6 %
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                64     240.23
+  Tap cell                                102     127.62
+  Clock buffer                              3      75.07
+  Timing Repair Buffer                     61     404.14
+  Inverter                                  6      27.53
+  Clock inverter                            1      30.03
+  Sequential cell                          20     404.14
+  Multi-Input combinational cell          419    3129.25
+  Total                                   676    4438.01
+Writing OpenROAD database to '/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/config/runs/RUN_2026-11-15_18-32-54/36-openroad-resizertimingpostcts/mac8.odb'…
+Writing netlist to '/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/config/runs/RUN_2026-11-15_18-32-54/36-openroad-resizertimingpostcts/mac8.nl.v'…
+Writing powered netlist to '/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/config/runs/RUN_2026-11-15_18-32-54/36-openroad-resizertimingpostcts/mac8.pnl.v'…
+Writing layout to '/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/config/runs/RUN_2026-11-15_18-32-54/36-openroad-resizertimingpostcts/mac8.def'…
+Writing timing constraints to '/home/abhik_chakraborty/vlsi_project/mac_assignment/original_design/config/runs/RUN_2026-11-15_18-32-54/36-openroad-resizertimingpostcts/mac8.sdc'…

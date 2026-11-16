@@ -1,0 +1,44 @@
+
+===========================================================================
+Violator List
+============================================================================
+[hold in-reg] reset -> _868_/D : -0.255764
+[hold in-reg] reset -> _869_/D : -0.253505
+[hold in-reg] reset -> _867_/D : -0.249920
+[hold in-reg] reset -> _855_/D : -0.122928
+[hold in-reg] reset -> _856_/D : -0.122696
+[hold in-reg] reset -> _857_/D : -0.122363
+[hold in-reg] reset -> _866_/D : -0.122352
+[hold in-reg] reset -> _862_/D : -0.122248
+[hold in-reg] reset -> _858_/D : -0.122221
+[hold in-reg] reset -> _859_/D : -0.122191
+[hold in-reg] reset -> _865_/D : -0.117741
+[hold in-reg] reset -> _861_/D : -0.115138
+[hold in-reg] reset -> _852_/D : -0.107517
+[hold in-reg] reset -> _853_/D : -0.106977
+[hold in-reg] reset -> _864_/D : -0.105644
+[hold in-reg] reset -> _863_/D : -0.105136
+[hold in-reg] reset -> _860_/D : -0.104942
+[hold in-reg] reset -> _854_/D : -0.103274
+[hold in-reg] reset -> _851_/D : -0.102455
+[hold in-reg] reset -> _850_/D : -0.065904
+[setup reg-reg] _855_/Q -> _869_/D : -1.563026
+[setup reg-reg] _855_/Q -> _868_/D : -1.496467
+[setup reg-reg] _855_/Q -> _867_/D : -1.434806
+[setup reg-reg] _855_/Q -> _866_/D : -1.251191
+[setup reg-reg] _855_/Q -> _865_/D : -1.209732
+[setup reg-reg] _855_/Q -> _864_/D : -1.056125
+[setup reg-reg] _855_/Q -> _863_/D : -0.844743
+[setup reg-reg] _855_/Q -> _861_/D : -0.729622
+[setup reg-reg] _855_/Q -> _862_/D : -0.690097
+[setup reg-reg] _855_/Q -> _859_/D : -0.648561
+[setup reg-reg] _855_/Q -> _860_/D : -0.532501
+[setup reg-reg] _855_/Q -> _858_/D : -0.476664
+[setup reg-reg] _855_/Q -> _856_/D : -0.179385
+[setup reg-reg] _855_/Q -> _857_/D : -0.174249
+Writing metric timing__hold_vio__count__corner:nom_tt_025C_1v80: 20
+Writing metric timing__hold_r2r__ws__corner:nom_tt_025C_1v80: 1e30
+Writing metric timing__hold_r2r_vio__count__corner:nom_tt_025C_1v80: 0
+Writing metric timing__setup_vio__count__corner:nom_tt_025C_1v80: 14
+Writing metric timing__setup_r2r__ws__corner:nom_tt_025C_1v80: -1.563026
+Writing metric timing__setup_r2r_vio__count__corner:nom_tt_025C_1v80: 14

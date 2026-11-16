@@ -1,0 +1,132 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/abhik_chakraborty/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading timing models for corner nom_ff_n40C_1v95…
+Reading timing library for the 'nom_ff_n40C_1v95' corner at '/home/abhik_chakraborty/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib'…
+Reading timing models for corner nom_ss_100C_1v60…
+Reading timing library for the 'nom_ss_100C_1v60' corner at '/home/abhik_chakraborty/.volare/volare/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_100C_1v60.lib'…
+Reading OpenROAD database at '/home/abhik_chakraborty/vlsi_project/mac_assignment/runs/RUN_2026-11-10_19-18-53/34-openroad-cts/mac8.odb'…
+Reading design constraints file at '/nix/store/ss2cw3sxbrwwx9jl0rrppbw4kgcmgi2n-python3-3.11.9-env/lib/python3.11/site-packages/openlane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 0
+[INFO] Setting input delay to: 0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5%
+[INFO] Setting RC values…
+[INFO RSZ-0094] Found 18 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 18 out of 18 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |    WNS   |   TNS      |  Viol  | Worst
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |            | Endpts | Endpt
+---------------------------------------------------------------------------------------------------
+        0 |       0 |       0 |        0 |      0 |     0 |   -5.589 |      -67.8 |     18 | _869_/D
+       10 |       0 |       6 |        4 |      0 |     2 |   -5.152 |      -65.3 |     18 | _869_/D
+       20 |       0 |       9 |       10 |      0 |     6 |   -5.032 |      -63.9 |     18 | _869_/D
+       30 |       0 |      11 |       20 |      0 |    10 |   -4.792 |      -62.1 |     18 | _869_/D
+       36 |       0 |      14 |       20 |      0 |    12 |   -4.719 |      -61.6 |     18 | _869_/D
+       38 |       0 |      14 |       20 |      0 |    13 |   -4.718 |      -61.6 |     18 | _869_/D
+       40 |       0 |      15 |       20 |      0 |    13 |   -4.727 |      -61.6 |     18 | _869_/D
+       40 |       0 |      14 |       20 |      0 |    13 |   -4.718 |      -61.6 |     18 | _869_/D
+       48 |       0 |      15 |       21 |      0 |    15 |   -4.717 |      -61.4 |     18 | _869_/D
+       50 |       0 |      15 |       21 |      0 |    16 |   -4.717 |      -61.3 |     18 | _869_/D
+       51 |       0 |      15 |       22 |      0 |    15 |   -4.717 |      -61.4 |     18 | _869_/D
+       59 |       0 |      20 |       24 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+       60 |       0 |      20 |       24 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+       62 |       0 |      20 |       24 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+       70 |       0 |      25 |       24 |      0 |    18 |   -4.627 |      -59.6 |     18 | _869_/D
+       70 |       0 |      21 |       24 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+       72 |       0 |      21 |       24 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+       80 |       0 |      27 |       26 |      0 |    16 |   -4.620 |      -61.5 |     18 | _869_/D
+       83 |       0 |      26 |       25 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+       88 |       0 |      27 |       25 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+       90 |       0 |      28 |       25 |      0 |    16 |   -4.620 |      -60.1 |     18 | _869_/D
+      100 |       0 |      36 |       27 |      0 |    17 |   -4.627 |      -60.4 |     18 | _869_/D
+      100 |       0 |      32 |       26 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+      107 |       0 |      34 |       26 |      0 |    16 |   -4.620 |      -60.8 |     18 | _869_/D
+      110 |       0 |      34 |       26 |      0 |    18 |   -4.620 |      -60.8 |     18 | _869_/D
+      116 |       0 |      36 |       28 |      0 |    18 |   -4.615 |      -60.8 |     18 | _869_/D
+      120 |       0 |      36 |       32 |      0 |    19 |   -4.615 |      -61.1 |     18 | _869_/D
+      130 |       0 |      40 |       40 |      0 |    21 |   -4.566 |      -60.4 |     18 | _869_/D
+      140 |       0 |      47 |       46 |      0 |    21 |   -4.567 |      -60.9 |     18 | _869_/D
+      150 |       0 |      54 |       52 |      0 |    21 |   -4.567 |      -61.3 |     18 | _869_/D
+      160 |       0 |      61 |       58 |      0 |    21 |   -4.567 |      -61.7 |     18 | _869_/D
+      170 |       0 |      67 |       66 |      0 |    21 |   -4.686 |      -62.6 |     18 | _855_/D
+      180 |       0 |      72 |       70 |      0 |    24 |   -4.621 |      -62.5 |     18 | _855_/D
+      180 |       0 |      54 |       56 |      0 |    21 |   -4.566 |      -60.4 |     18 | _869_/D
+      190 |       0 |      58 |       56 |      0 |    26 |   -4.566 |      -60.1 |     18 | _869_/D
+      200 |       0 |      63 |       60 |      0 |    29 |   -4.566 |      -60.4 |     18 | _869_/D
+      210 |       0 |      70 |       66 |      0 |    29 |   -4.566 |      -60.8 |     18 | _869_/D
+      220 |       0 |      76 |       74 |      0 |    29 |   -4.566 |      -62.3 |     18 | _869_/D
+      230 |       0 |      83 |       80 |      0 |    29 |   -4.566 |      -62.8 |     18 | _869_/D
+      239 |       0 |      73 |       71 |      0 |    25 |   -4.566 |      -60.1 |     18 | _869_/D
+      240 |       0 |      73 |       71 |      0 |    25 |   -4.566 |      -60.1 |     18 | _869_/D
+      250 |       0 |      77 |       78 |      0 |    28 |   -4.566 |      -60.4 |     18 | _869_/D
+      260 |       0 |      84 |       80 |      0 |    30 |   -4.566 |      -60.0 |     18 | _869_/D
+      270 |       0 |      89 |       86 |      0 |    32 |   -4.566 |      -60.2 |     18 | _869_/D
+      277 |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     18 | _869_/D
+      278 |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     279* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     280* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     280* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     281* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     282* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     283* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     284* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     285* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     286* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     287* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     288* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     289* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     290* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     290* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     291* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     292* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     293* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     294* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+     295* |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+    final |       0 |      87 |       83 |      0 |    30 |   -4.566 |      -59.9 |     17 | _869_/D
+---------------------------------------------------------------------------------------------------
+[INFO RSZ-0040] Inserted 25 buffers.
+[INFO RSZ-0041] Resized 87 instances.
+[INFO RSZ-0043] Swapped pins on 30 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0046] Found 20 endpoints with hold violations.
+Iteration | Resized | Buffers | Cloned Gates |   WNS   |   TNS   | Endpoint
+---------------------------------------------------------------------------
+        0 |       0 |       0 |            0 |  -0.254 |  -2.703 | _868_/D
+    final |       0 |      16 |            0 |  -0.007 |  -0.007 | _852_/D
+---------------------------------------------------------------------------
+[WARNING RSZ-0064] Unable to repair all hold checks within margin.
+[INFO RSZ-0032] Inserted 16 hold buffers.
+Placement Analysis
+---------------------------------
+total displacement        397.8 u
+average displacement        0.5 u
+max displacement           12.3 u
+original HPWL            8809.1 u
+legalized HPWL           9532.5 u
+delta HPWL                    8 %
+
+[INFO DPL-0020] Mirrored 207 instances
+[INFO DPL-0021] HPWL before            9532.5 u
+[INFO DPL-0022] HPWL after             9185.6 u
+[INFO DPL-0023] HPWL delta               -3.6 %
+[INFO] Setting RC values…
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                70     262.75
+  Tap cell                                129     161.40
+  Clock buffer                              3      75.07
+  Timing Repair Buffer                    116     750.72
+  Inverter                                  6      22.52
+  Clock inverter                            1      30.03
+  Sequential cell                          20     404.14
+  Multi-Input combinational cell          419    3155.53
+  Total                                   764    4862.16
+Writing OpenROAD database to '/home/abhik_chakraborty/vlsi_project/mac_assignment/runs/RUN_2026-11-10_19-18-53/36-openroad-resizertimingpostcts/mac8.odb'…
+Writing netlist to '/home/abhik_chakraborty/vlsi_project/mac_assignment/runs/RUN_2026-11-10_19-18-53/36-openroad-resizertimingpostcts/mac8.nl.v'…
+Writing powered netlist to '/home/abhik_chakraborty/vlsi_project/mac_assignment/runs/RUN_2026-11-10_19-18-53/36-openroad-resizertimingpostcts/mac8.pnl.v'…
+Writing layout to '/home/abhik_chakraborty/vlsi_project/mac_assignment/runs/RUN_2026-11-10_19-18-53/36-openroad-resizertimingpostcts/mac8.def'…
+Writing timing constraints to '/home/abhik_chakraborty/vlsi_project/mac_assignment/runs/RUN_2026-11-10_19-18-53/36-openroad-resizertimingpostcts/mac8.sdc'…
