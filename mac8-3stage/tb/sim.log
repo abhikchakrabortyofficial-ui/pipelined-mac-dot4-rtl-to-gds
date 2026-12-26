@@ -1,0 +1,5 @@
+VCD info: dumpfile mac8_tb.vcd opened for output.
+--------------------------------------------------
+checks=3562 errors=0
+TEST PASSED
+mac8_tb.v:126: $finish called at 14231000 (1ps)

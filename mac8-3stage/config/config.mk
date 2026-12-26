@@ -1,0 +1,9 @@
+export DESIGN_NAME = mac8
+export DESIGN_NICKNAME = mac_lp
+export PLATFORM = sky130hd
+export VERILOG_FILES = $(dir $(DESIGN_CONFIG))../rtl/mac8.v
+export SDC_FILE = $(dir $(DESIGN_CONFIG))../constraints/constraints.sdc
+export DIE_AREA = 0 0 100 100
+export CORE_AREA = 5 5 95 95
+export PLACE_DENSITY = 0.70
+export ABC_AREA = 1
