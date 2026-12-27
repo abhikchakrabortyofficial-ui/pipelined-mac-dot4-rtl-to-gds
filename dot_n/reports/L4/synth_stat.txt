@@ -1,0 +1,54 @@
+
+23. Printing statistics.
+
+=== dot_n ===
+
+        +----------------------------Count including submodules.
+        |        +-------------------Area including submodules.
+        |        |        +----------Local count, excluding submodules.
+        |        |        |        +-Local area, excluding submodules.
+        |        |        |        | 
+     1813        -     1813        - wires
+     1898        -     1898        - wire bits
+     1249        -     1249        - public wires
+     1334        -     1334        - public wire bits
+        6        -        6        - ports
+       91        -       91        - port bits
+        -        -        -        - memories
+        -        -        -        - memory bits
+        -        -        -        - processes
+     1491 1.46E+04     1491 1.46E+04 cells
+        1    7.507        1    7.507   sky130_fd_sc_hd__a21boi_0
+        3   22.522        3   22.522   sky130_fd_sc_hd__a21boi_1
+       11   82.579       11   82.579   sky130_fd_sc_hd__a21o_1
+       52   260.25       52   260.25   sky130_fd_sc_hd__a21oi_1
+        3   26.275        3   26.275   sky130_fd_sc_hd__a21oi_2
+        4   25.024        4   25.024   sky130_fd_sc_hd__a31oi_1
+        4   20.019        4   20.019   sky130_fd_sc_hd__buf_2
+        7    52.55        7    52.55   sky130_fd_sc_hd__buf_4
+        7   26.275        7   26.275   sky130_fd_sc_hd__clkbuf_1
+      248 4.96E+03      248 4.96E+03   sky130_fd_sc_hd__dfxtp_1
+      178 3.56E+03      178 3.56E+03   sky130_fd_sc_hd__fa_1
+      162 2.03E+03      162 2.03E+03   sky130_fd_sc_hd__ha_1
+      125    469.2      125    469.2   sky130_fd_sc_hd__inv_1
+        2    7.507        2    7.507   sky130_fd_sc_hd__inv_2
+      189   709.43      189   709.43   sky130_fd_sc_hd__nand2_1
+        8   50.048        8   50.048   sky130_fd_sc_hd__nand2_2
+        4   45.043        4   45.043   sky130_fd_sc_hd__nand2_4
+       61  305.293       61  305.293   sky130_fd_sc_hd__nand3_1
+        2   20.019        2   20.019   sky130_fd_sc_hd__nand3_2
+        1    7.507        1    7.507   sky130_fd_sc_hd__nand3b_1
+      317 1.19E+03      317 1.19E+03   sky130_fd_sc_hd__nor2_1
+        1    6.256        1    6.256   sky130_fd_sc_hd__nor2_2
+        4   20.019        4   20.019   sky130_fd_sc_hd__nor3_1
+        1    10.01        1    10.01   sky130_fd_sc_hd__nor3_2
+        8   50.048        8   50.048   sky130_fd_sc_hd__nor4_1
+       27   135.13       27   135.13   sky130_fd_sc_hd__o21ai_0
+        7    52.55        7    52.55   sky130_fd_sc_hd__o21bai_1
+        1    6.256        1    6.256   sky130_fd_sc_hd__or2_2
+        8   70.067        8   70.067   sky130_fd_sc_hd__xnor2_1
+       45  394.128       45  394.128   sky130_fd_sc_hd__xor2_1
+
+   Chip area for module '\dot_n': 14626.528000
+     of which used for sequential elements: 4964.761600 (33.94%)
+

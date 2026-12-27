@@ -1,0 +1,7 @@
+Reading results/sky130hd/dot_n/L8/6_final.gds ..
+    0.3s DRC section
+    0.3s BEOL section
+   47.0s OFFGRID-ANGLES section
+   48.2s Writing report database: /home/abhik_chakraborty/mac_project/OpenROAD-flow-scripts/flow/reports/sky130hd/dot_n/L8/6_drc.lyrdb ..
+   48.2s Total violations: 0
+Elapsed time: 0:48.50[h:]min:sec. CPU time: user 70.20 sys 0.86 (146%). Peak memory: 446968KB.
